@@ -1,0 +1,11 @@
+{
+    "names": [
+        "Arthur", "Martha", "George", "Lucy", "Henry", "Alice", "Victor", "Clara"
+    ],
+    "rooms": [
+        "Kitchen", "Library", "Garden", "Lounge", "Dining Room", "Cellar", "Billiard Room"
+    ],
+    "weapons": [
+        "Knife", "Poison", "Rope", "Candlestick", "Revolver", "Lead Pipe", "Wrench"
+    ]
+}
